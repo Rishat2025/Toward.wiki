@@ -19,29 +19,5 @@
   <li><b>Responsive Design:</b> Works perfectly on desktop, tablet, and mobile.</li>
 </ul>
 
-<hr style="width:60%; margin:25px auto;">
-
-<h2>📄 Pages & Navigation</h2>
-<table align="center" style="border-collapse:collapse; font-size:15px; max-width:600px;">
-<tr><td><b>Page</b></td><td><b>Description</b></td></tr>
-<tr><td>Home</td><td>Main landing page showing featured products</td></tr>
-<tr><td>Login</td><td>User authentication page</td></tr>
-<tr><td>Register</td><td>Create a new account</td></tr>
-<tr><td>Product Listing</td><td>Browse all products with categories & filters</td></tr>
-<tr><td>Product Details</td><td>Detailed view of a single product</td></tr>
-<tr><td>Cart</td><td>Manage your shopping cart items</td></tr>
-<tr><td>Checkout</td><td>Complete payment and order</td></tr>
-<tr><td>Admin Panel</td><td>Manage the website backend</td></tr>
-</table>
-
-
-
-
-
-
-
-
-
-
 
 </div>
