@@ -3,7 +3,7 @@
 <h1>🐍 <span style="color:#2b6cb0;">Django E-Commerce Project</span></h1>
 <p style="font-size:16px; color:#555;">A modern web application built using Python & Django framework. Explore all features, pages, and workflows here.</p>
 
-<img src="https://via.placeholder.com/600x200.png?text=Django+Project+Banner" alt="Django Project" style="border-radius:10px; margin-top:10px;"/>
+
 
 <hr style="width:60%; margin:25px auto;">
 
@@ -34,19 +34,14 @@
 <tr><td>Admin Panel</td><td>Manage the website backend</td></tr>
 </table>
 
-<hr style="width:60%; margin:25px auto;">
 
-<h2>👥 Team & Contributors</h2>
-<ul style="list-style-type:none; padding-left:0; font-size:15px; color:#333;">
-  <li>1. <b>Rishat Bin Sultan (RS)</b></li>
-  <li>2. <b>Fariha Islam (FI)</b></li>
-  <li>3. <b>Nawsin Hossain Barta (NHB)</b></li>
-</ul>
 
-<hr style="width:60%; margin:25px auto;">
 
-<p style="font-size:13px; color:gray;">
-© 2025 <a href="https://github.com/YourUsername" style="color:gray;">Your Name</a> | Built with ❤️ using <b>Django</b> & <b>GitHub Wiki</b>
-</p>
+
+
+
+
+
+
 
 </div>
