@@ -1,88 +1,47 @@
-<div align="center" style="font-family:'Segoe UI','Helvetica Neue',sans-serif; line-height:1.6;">
+# 🚀 Kenakata Django E-Commerce Project — Features Overview
 
-<h1>🚀 <span style="color:#2b6cb0;">Kenakata Django E-Commerce Project</span> — Features Overview</h1>
+This document provides a concise overview of all the major features and pages implemented in the **Kenakata Django E-Commerce project**.
 
-<p style="font-size:16px; color:#555; max-width:700px; margin:auto;">
-Explore all the core pages and features implemented in this Django e-commerce project.
-</p>
+---
 
-<hr style="width:60%; margin:25px auto;">
+## 1. Account
+Manage user profiles, view order history, and update personal information securely.
 
-<h2>📄 Project Features & Pages</h2>
+## 2. Cart
+Add, remove, or update items before checkout; view total price and quantity dynamically.
 
-<div style="display:flex; flex-wrap:wrap; justify-content:center; gap:15px; max-width:900px; margin:auto;">
+## 3. Category
+Browse products organized by categories for easy navigation.
 
-<!-- Feature Card -->
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Account</b><br>
-User profile management, settings, and history.
-</div>
+## 4. Contact
+Access the support page to submit queries or communicate with the team.
 
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Cart</b><br>
-Add, remove, or update items before checkout.
-</div>
+## 5. Index
+The home page featuring highlighted products, categories, and promotions.
 
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Category</b><br>
-Browse products by category.
-</div>
+## 6. Login
+User authentication page allowing secure login with email/username and password.
 
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Contact</b><br>
-Support and contact page.
-</div>
+## 7. Order Confirmation
+Display a summary of the order after successful checkout, including items, total cost, and shipping details.
 
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Index</b><br>
-Home page with featured products.
-</div>
+## 8. Payment
+Secure payment gateway integration for completing transactions online.
 
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Login</b><br>
-User authentication page.
-</div>
+## 9. Product Details
+Detailed view of each product, including images, description, price, and specifications.
 
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Order Confirmation</b><br>
-Order summary after successful checkout.
-</div>
+## 10. Register
+New user registration page with email verification and password security.
 
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Payment</b><br>
-Secure payment processing.
-</div>
+## 11. Return Policy
+Information about returning products, eligibility, and process guidelines.
 
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Product Details</b><br>
-View full product information.
-</div>
+## 12. Search Result
+Displays search results based on user queries with relevant filters.
 
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Register</b><br>
-Create a new user account.
-</div>
+## 13. Shipping Info
+Provides shipping options, estimated delivery time, and tracking details.
 
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Return Policy</b><br>
-Information about product returns.
-</div>
-
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Search Result</b><br>
-Displays results for user queries.
-</div>
-
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Shipping Info</b><br>
-Delivery details and tracking.
-</div>
-
-<div style="border:1px solid #ddd; border-radius:10px; padding:15px; width:180px; text-align:center; box-shadow:1px 1px 5px rgba(0,0,0,0.1);">
-<b>Support Page</b><br>
-Help and FAQs for users.
-</div>
-
-</div>
-
-</div>
+## 14. Support Page
+Help center with FAQs, contact options, and troubleshooting guides.
