@@ -1,8 +1,5 @@
-# 🚀 This document provides a concise overview of all the major features and pages implemented in the **Kenakata Django E-Commerce project**.
+# 🚀 This document provides a concise overview of all the major features and pages implemented in the 
 
-
-
----
 
 ## 1. Account
 Manage user profiles, view order history, and update personal information securely.
