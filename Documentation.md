@@ -1,8 +1,8 @@
 
 
 This Django project uses two main documentation tools
--Sphinx
--MkDocs
+- Sphinx
+- MkDocs
 
 ---
 
