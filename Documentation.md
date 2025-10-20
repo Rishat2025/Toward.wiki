@@ -1,7 +1,8 @@
-# 🧭 Documentation Tools Overview
 
-This Django project uses two main documentation tools: **Sphinx** and **MkDocs**.  
-Both tools help maintain clear, structured, and accessible project documentation.
+
+This Django project uses two main documentation tools
+-Sphinx
+-MkDocs
 
 ---
 
