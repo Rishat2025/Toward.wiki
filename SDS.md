@@ -5,7 +5,7 @@
 > The **Software Design Specification (SDS)** is a formal blueprint that transforms software requirements into practical solutions. It captures the architecture, components, behavior, and user interface design for your entire system, ensuring everyone on the team understands *how* the software will be built, integrated, and operated.
 >
 > **How SDS Works:**  
-> SDS guides developers and stakeholders from concept to implementation. It uses diagrams, models, structure charts, and interface descriptions to show how each part fits together. This document helps avoid misunderstandings, enables collaboration, and maintains development quality and consistency.[1][2]
+> SDS guides developers and stakeholders from concept to implementation. It uses diagrams, models, structure charts, and interface descriptions to show how each part fits together. This document helps avoid misunderstandings, enables collaboration, and maintains development quality and consistency.
 
 ---
 
@@ -32,13 +32,5 @@
 
 ---
 
-### 📍 For full SDS details & diagrams:
-**[Kenakata SDS Documentation (DOCX)](sandbox:/kenakata_sds_summary.docx)**
+### 📍 [Click here for full SDS details & diagrams](https://github.com/Rishat2025)
 
----
-
-<!--
-References:
-[1] https://www.techtarget.com/searchsoftwarequality/tip/A-guide-to-software-design-documentation-and-specifications
-[2] https://rewisoft.com/blog/how-to-write-the-design-specifications-quick-guide/
--->
