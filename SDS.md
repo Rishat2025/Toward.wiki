@@ -27,10 +27,8 @@
 
 ---
 
-> **In Short:**  
-> The SDS turns requirements into a concrete map for building your software. It makes your design clear, coordinated, and ready for coding—all structured for real teamwork.
 
----
+
 
 ### 📍 [Click here for full SDS details & diagrams](https://github.com/Rishat2025)
 
