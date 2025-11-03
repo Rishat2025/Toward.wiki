@@ -9,9 +9,9 @@
 
 ### ✔️ Attendance
 
-- 👤 Rishat RS
-- 👤 Fariha FI
-- 👤 Nawsin NBH
+- 👤 Rishat (RS)
+- 👤 Fariha (FI)
+- 👤 Nawsin (NBH)
 
 
 ---
