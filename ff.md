@@ -103,6 +103,6 @@ class LoginViewTest(TestCase):
         }, follow=True)
         self.assertContains(response, "Invalid email or password.")
         self.assertFalse(response.context['user'].is_authenticated)
-```python
+```
 
 
